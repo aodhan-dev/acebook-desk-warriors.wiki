@@ -33,7 +33,8 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Travis, dev infrastructure
 
 **Experiences**
-- Front-end, CSS, Rails
+- Front-end, CSS
+- Rails
 
 ### Krzystof
 **Motivations**
