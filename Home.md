@@ -1,6 +1,6 @@
 # Welcome to the Desk Warriors Acebook project diary.
 ## Pre-project kick-off
-We had a kick-off meeting to share our motivations for this project - i.e. what technical and teamwork learnings we hoped to get from it. We also shared what experiences we would bring to help the team as a whole.
+We had a kick-off meeting to share our motivations for this project - i.e. what technical and teamwork learnings we hoped to get from it. We also shared what experiences we each would bring to help the whole team.
 
 ### Aiden
 **Motivations**
