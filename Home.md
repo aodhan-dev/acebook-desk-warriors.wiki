@@ -1,7 +1,7 @@
 # Welcome to the Desk Warriors Acebook project diary.
 ## Pre-project kick-off
 We had a kick-off meeting to share our motivations for this project - i.e. what technical and teamwork learnings we hoped to get from it - and also what experiences we had which we could bring to help the team as a whole. These were as follows:
-*Aiden*
+###Aiden
 _Motivations_
 •Front-end, CSS, bootstrap
 •Rails, controllers, views, routing
@@ -11,7 +11,7 @@ _Motivations_
 _Experiences_
 •Github, branching, merging, Travis CI
 
-*Diptis*
+###Diptis
 _Motivations_
 •Front-end, CSS, bootstrap
 •Rails, controllers, views, routing
@@ -22,7 +22,7 @@ _Motivations_
 _Experiences_
 •Project management, timekeeping, team processes
 
-*Sherif*
+###Sherif
 _Motivations_
 •Testing, esp. feature testing
 •Github, branching, merging
@@ -30,7 +30,7 @@ _Motivations_
 _Experiences_
 •Front-end, CSS, Rails
 
-*Krzystof*
+###Krzystof
 _Motivations_
 •Admin in project set-up, Waffle
 •Testing, RSpec, Capybara,
