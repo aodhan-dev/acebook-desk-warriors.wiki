@@ -3,14 +3,14 @@
 We had a kick-off meeting to share our motivations for this project - i.e. what technical and teamwork learnings we hoped to get from it - and also what experiences we had which we could bring to help the team as a whole. These were as follows:
 ### Aiden
 *Motivations*
--Front-end, CSS, bootstrap
--Rails, controllers, views, routing
--Pairing
--Improving focus and time-management
--Practising communications
+- Front-end, CSS, bootstrap
+- Rails, controllers, views, routing
+- Pairing
+- Improving focus and time-management
+- Practising communications
 *Experiences*
--Github, branching, merging
--Travis CI
+- Github, branching, merging
+- Travis CI
 
 ### Diptis
 _Motivations_
