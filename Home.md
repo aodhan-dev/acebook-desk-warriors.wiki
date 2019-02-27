@@ -15,32 +15,32 @@ _Experiences_
 - Travis CI
 
 ### Diptis
-_Motivations_
+**Motivations**
 - Front-end, CSS, bootstrap
 - Rails, controllers, views, routing
 - Back-end, databases
 - Github, branching, merging
 - Travis
 - Testing
-_Experiences_
+**Experiences**
 - Project management, timekeeping, team processes
 
 ### Sherif
-_Motivations_
-•Testing, esp. feature testing
-•Github, branching, merging
-•Travis, dev infrastructure
-_Experiences_
-•Front-end, CSS, Rails
+**Motivations**
+- Testing, esp. feature testing
+- Github, branching, merging
+- Travis, dev infrastructure
+**Experiences**
+- Front-end, CSS, Rails
 
 ### Krzystof
-_Motivations_
-•Admin in project set-up, Waffle
-•Testing, RSpec, Capybara,
-•Github, branching, merging
-•Rails
-•Travis
-_Experiences_
+**Motivations**
+- Admin in project set-up, Waffle
+- Testing, RSpec, Capybara,
+- Github, branching, merging
+- Rails
+- Travis
+**Experiences**
 - Front-end, CSS, bootstrap
  
 ## Project processes and Agile Ceremonies
