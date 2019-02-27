@@ -36,7 +36,7 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Front-end, CSS
 - Rails
 
-### Krzystof
+### Krzysztof
 **Motivations**
 - Admin in project set-up, Waffle
 - Testing, RSpec, Capybara,
