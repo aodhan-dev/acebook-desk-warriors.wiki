@@ -24,7 +24,7 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Testing
 
 **Experiences**
-- Project management, team processes, timnekeeping
+- Project management, team processes, timekeeping
 
 ### Sherif
 **Motivations**
