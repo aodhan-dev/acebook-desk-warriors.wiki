@@ -22,6 +22,7 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Github, branching, merging
 - Travis
 - Testing
+
 **Experiences**
 - Project management, timekeeping, team processes
 
@@ -30,6 +31,7 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Testing, esp. feature testing
 - Github, branching, merging
 - Travis, dev infrastructure
+
 **Experiences**
 - Front-end, CSS, Rails
 
@@ -40,6 +42,7 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Github, branching, merging
 - Rails
 - Travis
+
 **Experiences**
 - Front-end, CSS, bootstrap
  
