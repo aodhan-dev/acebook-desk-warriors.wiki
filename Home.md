@@ -7,7 +7,8 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Rails, controllers, views, routing
 - Pairing
 - Improving focus and time-management
-- Practising communications
+- Practising communication
+
 *Experiences*
 - Github, branching, merging
 - Travis CI
