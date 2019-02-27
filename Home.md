@@ -52,4 +52,4 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 
 **Retros** at 4.30pm on Tues and Thurs this week, 5pm on Mon, Wed and Fri next week
 
-Planning meetings will happen on Wed and Fri this week, Tues and Thurs next week, time for those tbd
+**Planning meetings** will happen on Wed and Fri in week 1, Tues and Thurs in week 2, normally early in the morning.
