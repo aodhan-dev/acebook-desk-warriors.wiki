@@ -47,7 +47,7 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 **Experiences**
 - Front-end, CSS, bootstrap
  
-## Project processes and Agile Ceremonies
+## Project processes and Agile ceremonies
 **Stand-ups** at 9.30am and 2pm everyday
 
 **Retros** at 4.30pm on Tues and Thurs this week, 5pm on Mon, Wed and Fri next week
