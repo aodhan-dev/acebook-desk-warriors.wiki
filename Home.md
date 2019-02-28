@@ -50,6 +50,8 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 ## Project processes and Agile ceremonies
 **Stand-ups** at 9.30am and 2pm everyday
 
-**Retros** at 4.30pm on Tues and Thurs this week, 5pm on Mon, Wed and Fri next week
+**Retros** at
+- week 1 (commencing Feb 25th) : 4.30pm on Tues and Thurs
+- week 2 (commencing Mar 4th) : 4.30pm on Mon, 5pm on Wed and Fri
 
 **Planning meetings** will happen on Wed and Fri in week 1, Tues and Thurs in week 2, normally early in the morning.
