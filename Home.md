@@ -34,14 +34,14 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 
 **Experiences**
 - Front-end, CSS
-- Rails
+- Rails, controllers, views, routing
 
 ### Krzysztof
 **Motivations**
 - Admin in project set-up, Waffle
 - Testing, RSpec, Capybara,
 - Github, branching, merging
-- Rails
+- Rails, controllers, views, routing
 - Travis
 
 **Experiences**
