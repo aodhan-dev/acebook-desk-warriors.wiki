@@ -64,7 +64,7 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Master/Dev branch
 - Travis CI
 - Heroku
-- Testing framework/test coverage
+- Testing framework / test coverage
 - Maintainability
 ### 2. Read the docs
 ### 3. Run towards discomfort - embrace the need to learn 
