@@ -60,14 +60,16 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 
 
 ## Mid-project learnings
-### 1. Deployment pipeline   - set-up the environment first
+### 1. Deployment pipeline - set-up the environment first
 - Master/Dev branch
 - Travis CI
 - Heroku
 - Testing framework/code coverage
 - Maintainability
-### 2. Run towards discomfort - embrace the need to learn 
+### 2. Read the docs
+### 3. Run towards discomfort - embrace the need to learn 
 - Distribute learning on Rails and Travis CI et al.
 - Make sure we all know all about what we are doing
 - Ask for help earlier and more often
 - Write a quality README
+- Write learning documentation in the wiki
