@@ -68,4 +68,6 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Maintainability
 ### 2. Run towards discomfort - embrace the need to learn 
 - Distribute learning on Rails and Travis CI et al.
-- sf
+- Make sure we all know all about what we are doing
+- Ask for help earlier and more often
+- Write a quality README
