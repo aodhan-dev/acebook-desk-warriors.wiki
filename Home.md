@@ -57,3 +57,15 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - week 2 (commencing Mar 4th) : 4.30pm on Mon, 5pm on Wed and Fri
 
 **Planning meetings** will happen on Wed and Fri in week 1, Tues and Thurs in week 2, normally early in the morning.
+
+
+## Mid-project learnings
+### 1. Deployment pipeline   - set-up the environment first
+- Master/Dev branch
+- Travis CI
+- Heroku
+- Testing framework/code coverage
+- Maintainability
+### 2. Run towards discomfort - embrace the need to learn 
+- Distribute learning on Rails and Travis CI et al.
+- sf
