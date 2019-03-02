@@ -6,6 +6,6 @@ We were always looking on the positive side of things and helping each other wit
 ## Some fun stuff
 Most days I posted a tune around lunchtime. All are bands with 4 members like our team and there was a tenuous link to something we had been working on that day.
 - Monday 1: Ceremony by New Order https://www.youtube.com/watch?v=fi33-cITS0s (Agile Ceremony planning)
-- Tuesday 1: Last Train To Clarksville  by The Monkees https://youtu.be/ZcXpKiY2MXE (Rails learning)
-- Thursday 1: Flowers by Travis https://www.youtube.com/watch?v=AFvfX3Mfd9E&t=47 (Travis issue re Heroku)
+- Tuesday 1: Last Train To Clarksville  by The Monkees https://youtu.be/ZcXpKiY2MXE (Rails learning and doing)
+- Thursday 1: Flowers by Travis https://www.youtube.com/watch?v=AFvfX3Mfd9E&t=47 (Travis issue, in fact more to do with Heroku)
 - Friday 1: Waterfall by The Stone Roses https://youtu.be/7NrLBlw9WZE (alternative to Agile)
