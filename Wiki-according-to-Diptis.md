@@ -1,6 +1,7 @@
 ## Motivational comments
 We were always looking on the positive side of things and helping each other with motivational chats and Slack comments, often riffing on the Warriors theme. On the first day one thing I wrote was:
 > We are 4 four legs of a table, 4 sides of a square, 4 dimensions of space and time, 4 horsemen of the..  We back each other up and we're in the same back 4 (if we were in a 4-4-2 team formation).
+>
 > Go Desk-Warriors!
 
 ## Some fun stuff
