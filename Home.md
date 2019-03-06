@@ -76,6 +76,6 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 
 ## Reflections late on Wednesday 2
 The main process issues which have caused us delays and confusion has been
-- Github : Branching and Merge Conflicts > these have consumed a *lot* of time to resolve like days
-- Travis : Failed builds, also time consuming as we don't know why it fails, we stop and try and figure it out
-- Heroku issues : Again config issues are time consuming 
+- _Github_ : Branching and Merge Conflicts > these have consumed a *lot* of time to resolve like days
+- _Travis_ : Failed builds, also time consuming as we don't know why it fails, we stop and try and figure it out
+- _Heroku_ issues : Again config issues are time consuming 
