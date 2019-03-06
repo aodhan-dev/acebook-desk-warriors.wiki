@@ -11,5 +11,5 @@ Most days I posted a tune around lunchtime. With one exception they are from ban
 - Friday 1: [Waterfall](https://youtu.be/7NrLBlw9WZE) by The Stone Roses - alternative methodology to Agile
 - Tuesday 2: [Issues (Think About It)](https://www.youtube.com/watch?v=EmLHOGT0v4c) by Flight of the Conchords, project Issues
 
-### Project work in action
+### Project work in action - stock photo potential!
 ![](https://i.imgur.com/QBTUXIG.jpg)
