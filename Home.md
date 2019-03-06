@@ -73,3 +73,9 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 - Ask for help earlier and more often
 - Write a quality README
 - Write learning documentation in the wiki
+
+## Reflections late on Wednesday 2
+The main process issues which have caused us delays and confusion has been
+- Github : Branching and Merge Conflicts > these have consumed a *lot* of time to resolve like days
+- Travis : Failed builds, also time consuming as we don't know why it fails, we stop and try and figure it out
+- Heroku issues : Again config issues are time consuming 
