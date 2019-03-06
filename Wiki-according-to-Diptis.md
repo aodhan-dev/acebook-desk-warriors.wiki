@@ -12,4 +12,4 @@ Most days I posted a tune around lunchtime. With one exception they are from ban
 - Tuesday 2: [Issues (Think About It)](https://www.youtube.com/watch?v=EmLHOGT0v4c) by Flight of the Conchords, project Issues
 
 ### Project work in action
-![](https://ibb.co/kK4PWc2)
+![](https://i.imgur.com/QBTUXIG.jpg)
