@@ -18,4 +18,6 @@ To install Heroku CLI, open the Terminal and enter `brew tap heroku/brew && brew
 
 To install Travis CLI, open the Terminal and enter ` 
 
+To encrypt your API key, run `travis encrypt $(heroku auth:token) --add deploy.api_key`
+
 
