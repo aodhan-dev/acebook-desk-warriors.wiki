@@ -79,7 +79,6 @@ The main process issues which have caused us delays and confusion has been
 - **Github** : Branching and Merge Conflicts - these have consumed a **lot** of time to resolve, we are talking like 2 days
 - **Travis** : Failed builds, also time consuming as we don't know why it fails, we have to stop and try to figure it out
 - **Heroku** : Again config issues are **very** time consuming 
-
 `<!DOCTYPE html>
 <html>
 <body>
