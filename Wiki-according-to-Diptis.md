@@ -4,7 +4,7 @@ We were always looking on the positive side of things and helping each other wit
 > Go Desk-Warriors!
 
 ## Some fun stuff
-Most days I posted a tune around lunchtime. With one exception they are from bands with 4 members like our team and there was a tenuous link to something we had been working on that day.
+Most days I posted a tune around lunchtime. With one exception they are from bands with 4 members like our team and there was a tenuous link to something we had been working on or dealing with that day.
 - Monday 1: [Ceremony](https://www.youtube.com/watch?v=fi33-cITS0s) by New Order - Agile Ceremony planning
 - Tuesday 1: [Last Train To Clarksville](https://youtu.be/ZcXpKiY2MXE) by The Monkees - Rails learning and doing
 - Thursday 1: [Flowers](https://www.youtube.com/watch?v=AFvfX3Mfd9E&t=47) by Travis - problem with Travis, in fact more to do with Heroku
