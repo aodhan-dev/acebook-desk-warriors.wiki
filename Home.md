@@ -79,3 +79,20 @@ The main process issues which have caused us delays and confusion has been
 - **Github** : Branching and Merge Conflicts - these have consumed a **lot** of time to resolve, we are talking like 2 days
 - **Travis** : Failed builds, also time consuming as we don't know why it fails, we have to stop and try to figure it out
 - **Heroku** : Again config issues are **very** time consuming 
+
+`<!DOCTYPE html>
+<html>
+<body>
+<table> <tr> <th>Name</th> <th>What learnings went well</th><th>What learnings were missed</th>
+<th>Further thoughts</th></tr> 
+<tr> <td><b>Diptis</b></td> <td>learnings1</td><td>learnings2</td><td>learnings3</td> </tr> 
+<tr> <td><b>Aiden</b></td> <td>learnings1</td><td>learnings2</td><td>learnings3</td> </tr>
+<tr> <td><b>Sherif</b></td> <td>learnings1</td><td>learnings2</td><td>learnings3</td> </tr>
+<tr> <td><b>Krzysztof</b></td> <td>learnings1</td><td>learnings2</td><td>learnings3</td> </tr>
+
+
+</table>
+
+
+</body>
+</html>`
