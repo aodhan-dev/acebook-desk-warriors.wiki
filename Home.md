@@ -80,12 +80,12 @@ The main process issues which have caused us delays and confusion has been
 - **Heroku** : Again config issues are **very** time consuming 
 
 ## End of project learnings
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <body>
 <table> <tr> <th>Name</th> <th>What learnings went well</th><th>What learnings were missed</th>
 <th>Further thoughts</th></tr> 
-<tr> <td><b>Diptis</b></td> <td>Git and Github</td><td>learnings2</td><td>learnings3</td> </tr> 
+<tr> <td><b>Diptis</b></td> <td>Git and Github branching and merging, basic Rails-controllers-views-routing, some Travis, Capybara testing, Waffle board</td><td>General Rails, General Travis, Front-end-CSS-bootstrap, Project tools and team processes were followed poorly</td><td>Too much analysis paralysis, Too much "mobbing" with little results, Too much solo work which left others in the dark, Too little use of Waffle to show what stories or work packages were being done with what objectives, and this meant it became increasingly difficult to share and pair on work packages</td> </tr> 
 <tr> <td><b>Aiden</b></td> <td>learnings1</td><td>learnings2</td><td>learnings3</td> </tr>
 <tr> <td><b>Sherif</b></td> <td>learnings1</td><td>learnings2</td><td>learnings3</td> </tr>
 <tr> <td><b>Krzysztof</b></td> <td>learnings1</td><td>learnings2</td><td>learnings3</td> </tr>
@@ -95,4 +95,4 @@ The main process issues which have caused us delays and confusion has been
 
 
 </body>
-</html>`
+</html>
