@@ -78,4 +78,4 @@ We had a kick-off meeting to share our motivations for this project - i.e. what 
 The main process issues which have caused us delays and confusion has been
 - **Github** : Branching and Merge Conflicts > these have consumed a *lot* of time to resolve like days
 - **Travis** : Failed builds, also time consuming as we don't know why it fails, we have to stop and try to figure it out
-- **Heroku** : Again config issues are time consuming 
+- **Heroku** : Again config issues are **very** time consuming 
