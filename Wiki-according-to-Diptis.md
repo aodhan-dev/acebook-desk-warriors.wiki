@@ -13,5 +13,5 @@ Most days I posted a tune around lunchtime. With one exception they are from ban
 - Thursday 2: [Do It Clean](https://www.youtube.com/watch?v=Z068mdgEn4s) by Echo And The Bunnymen - since we aim to write clean code
 - Friday 2: [Debaser](https://www.youtube.com/watch?v=-_JA3S1mfik) by The Pixies - we all deserve a holiday in Andalusia after this project
 
-### Project work in action - stock photo potential!
+## Project work in action - stock photo potential!
 ![](https://i.imgur.com/QBTUXIG.jpg)
